@@ -381,6 +381,10 @@
         spot.classList.remove('revealed');
       }
     });
+    window.addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+    e.preventDefault();
+  }
 
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && devOpen) toggleDevPanel();
